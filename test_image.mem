@@ -1,3 +1,27 @@
+// ====================================================================
+// Project: 8-bit Quantized MNIST Hardware Accelerator
+// File:    test_image.mem
+// Format:  8-bit signed hexadecimal (2-digit hex)
+// 
+// Description:
+// This file contains a 28x28 grayscale image (784 pixels).
+// Each pixel is normalized using PyTorch training constants:
+// Formula: pixel = int(clip(((raw_pixel - 0.1307) / 0.3081) * 128, -128, 127))
+//
+// Memory Mapping:
+// - Total Pixels: 784 (28 rows x 28 columns)
+// - Address Range: 0 to 783
+// - Data Width: 8 bits (Signed)
+//
+// Usage:
+// This file is loaded into the testbench memory array during 
+// simulation initialization via $readmemh().
+// ====================================================================
+
+// Start of Pixel Data (0x00 to 0x7F represent positive values, 
+// 0x81 to 0xFF represent negative/normalized values)
+
+
 00
 00
 00
